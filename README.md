@@ -13,4 +13,4 @@ Highlights:
 - 📚 Designed for Absolute Beginners
 
 
-
+visit this link to test the project (make take a minute to load ) : https://thinkboard-mern-7t6l.onrender.com
