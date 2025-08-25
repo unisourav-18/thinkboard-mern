@@ -10,5 +10,8 @@ Highlights:
 - 🚀 Completely Responsive UI
 - 🌐 Explore HTTP Methods, Status Codes & SQL vs NoSQL
 
-visit this link to test the project (make take a minute to load hang in there refresh the page after a minute) : https://thinkboard-mern-7t6l.onrender.com
+visit this link to test the project (will take a minute to load hang in there refresh the page after a minute) : 
+https://thinkboard-mern-7t6l.onrender.com
+
+
 
